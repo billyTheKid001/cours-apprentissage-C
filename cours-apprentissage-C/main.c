@@ -9,6 +9,11 @@
 
 int main(int argc, const char * argv[]) {
     // insert code here...
-    printf("Hello, World!\n");
+    /*
+    int nombreDeVie;
+    nombreDeVie = 5;
+    
+    printf("Il vous reste %d vies\n", nombreDeVie);
+    */
     return 0;
 }
